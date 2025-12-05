@@ -31,7 +31,10 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   [ ] Does the plan account for citing primary sources for all claims?
+*   [ ] Does the plan include a verification step for all claims against sources?
+*   [ ] Does the plan specify the use of APA citation format?
+*   [ ] Does the plan have a check for plagiarism?
 
 ## Project Structure
 
